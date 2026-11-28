@@ -4,7 +4,7 @@ function createBot() {
     const bot = mineflayer.createBot({
         host: 'LOSVERDADEROSINSANOS.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 19132,                // Puerto predeterminado de Minecraft
-        username: 'Bot24/7',    // Nombre genérico del bot/NPC dentro del juego
+        username: 'Bot247',    // Nombre genérico del bot/NPC dentro del juego
         version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
     });
 
